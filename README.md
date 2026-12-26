@@ -4,7 +4,7 @@
 ![Laravel](https://img.shields.io/badge/Laravel-13-ff2d20?logo=laravel&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-ready-3178c6?logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-38bdf8?logo=tailwindcss&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-all_rights_reserved-555)
 
 Full-stack Next.js and Laravel template with TypeScript, TailwindCSS, Axios, shadcn/ui-ready configuration, and Laravel Sanctum preparation.
 
@@ -318,7 +318,7 @@ For production Sanctum SPA auth, update your production CORS origins, stateful d
 
 ## License
 
-This project is open-sourced under the MIT License.
+All rights reserved. This is not open source: do not copy or reuse the code without written permission. See [LICENSE](LICENSE).
 
 ## Credits
 
